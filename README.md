@@ -1,3 +1,5 @@
+> **Status re-measured 2026-12-01 (estate D-audit pass 3, receipted):** the Space referenced by this README no longer exists: `SZLHOLDINGS/lambda-gate-holo` returns HF API 404 at re-measurement (2026-12-01 ~06:2xZ, device rail, token-side). Classification: repo-archived / space-down. Live-claims below are historical; this dated banner supersedes them.
+
 ---
 title: Lambda Gate - Conjecture 1, never green
 emoji: "⚖️"
